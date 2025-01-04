@@ -3,6 +3,7 @@ Welcome to the AerodromeUtilities documentation. This is to document all the fea
 
 ## Requirements
 - [QuickOSM](https://plugins.qgis.org/plugins/QuickOSM/)
+- [QGIS](https://www.qgis.org)
 
 ## Quickstart: Creating a Ground Layout
 
