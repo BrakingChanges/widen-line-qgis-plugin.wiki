@@ -35,9 +35,14 @@ After loading and grouping the layers, I recommend you add a google satellite ma
 
 Firstly, the connection will ask you for a name, you can use any name to name the XYZ tile connection, it will be name that also shows up on the Layers menu. The second parameter that is the most important is the URL which specifies where to get the tiles, for Google Maps Satellite use (https://www.google.cn/maps/vt?lyrs=s@189&gl=cn&x={x}&y={y}&z={z}). Leave all other parameters as default.
 
-After creating the XYZ tile connection item, drag it from the menu into the canvas and the google satellite map should show(you might need to reorder the map as it may be over the airport layers), which will result in a map like this:
+After creating the XYZ tile connection item, drag it from the menu into the canvas and the google satellite map should show(you might need to reorder the map as it may be over the airport layers by dragging the layer beneath the enclosing aerodrome and outside the group), which will result in a map like this:
 ![FAOR with Google Map Sat](https://github.com/user-attachments/assets/f1b7c360-90f0-40e9-ba33-5a35def4afac)
-Optionally, you can disable the enclosing aerodrome layer as it generally is only useful again during the export step
+Next, disable the enclosing aerodrome layer(by disabling the multopolygons and points layers) as it generally is only useful again during the export step plus it helps to be able to see the underlying satellite imagery for fine editing later on:
+![FAOR Enclose Disabled](https://github.com/user-attachments/assets/b3ab7b52-6854-4d12-839f-9752d67fd3f6)
+**NOTE: Remember to reenable the multipolygon layer as that will form part of the background of the airport during the export(the expoter will only export the actively selected layers)**
+
+With that, the importation step is complete and the data is ready for editing.
+
 
 
 
