@@ -1,5 +1,6 @@
 # AerodromeUtilities Documentation
-Welcome to the AerodromeUtilities documentation. This is to document all the features concisely and clearly
+Welcome to the AerodromeUtilities documentation, this page includes a quickstart on how to get a basic ground layout made(using FAOR), more specific algorithm pages coming soon!
+
 
 ## Requirements
 - [QuickOSM](https://plugins.qgis.org/plugins/QuickOSM/)
@@ -73,13 +74,31 @@ The output file is a path where the algorithm will save the resulting layer, for
 
 After running the algorithm, you should now have two (almost) perfectly sized runways that will need to be adjusted and fine-tuned:
 ![FAOR Runways](https://github.com/user-attachments/assets/0d3ff47e-d5f0-49b8-b47f-55e7501a9351)
-In order to fine tune the two runways, you can set the opacity in QGIS by right clicking on the layer, `Styles > Edit Symbol` and change the opacity using the opacity slider to any value you like(I reccommend using 50% opacity for editing purposes)
+
+In order to fine tune the two runways, you can set the opacity in QGIS by right clicking on the layer, `Styles > Edit Symbol` and change the opacity using the opacity slider to any value you like(I recommend using 50% opacity for editing purposes)
 ![image](https://github.com/user-attachments/assets/bfaa78aa-49d9-46e3-9038-f5c736b2f6a3)
+
 In terms of fine-tuning, we'll first start working on runway 03L/21R by extending the runway to include both paved RESAs by enabling edit mode for that layer by clicking the pencil icon in the toolbar:
 ![image](https://github.com/user-attachments/assets/57730c58-d12f-4a7b-82a7-d9165010a88a)
 
+The vertices of the runway polygon will show as points which are on the edges(lines) in red. In order to move the vertex to a new location, click on it, drag it to a new location and click to confirm the position. With the vertices all extended click the pencil icon again to exit edit mode, which will prompt you on whether to save the layer. Click "Save" and all your changes will be saved. The runway polygon should now look like this:
+![image](https://github.com/user-attachments/assets/87fadae5-2011-4fd7-aeb9-a483e091de2a)
 
+If you see multiple polygons within the runway layer, that means that this layer has several features(for example the RUNWAY layer should have both 03L/21R and 03R/21L). In order to prevent any overlap conflicts that would prevent an export, you can either delete the unnecessary features or snap the vertices together.
 
+#### Deleting Features
 
+##### By Selection
+In order to delete features, enable edit mode on the layer you want to delete the feature and use `Select Feature(s)` mode by going to `Edit > Select > Select Features`. If this selection mode is in use, the icon should be surrounded by a rounded square like this:  
+![image](https://github.com/user-attachments/assets/1a0519c2-fbb4-423e-bf28-db024c964d14)
 
+While this mode is active and edit mode enabled on the correct layer, drag over the area that contains the feature to be deleted which will be highlighted in yellow upon selection like this:
+![image](https://github.com/user-attachments/assets/f8a7992b-071c-4ec3-a7ff-f461cf9ea45e)  
+
+To delete the feature, press the `Delete` key on your keyboard which should give a prompt to confirm deletion to that which you press the `Enter` key or click on `Delete {x} Feature(s)` to delete the selected features. Alternatively, you can click the `Delete Selected` button in the toolbar which will bring up the same prompt.  
+![image](https://github.com/user-attachments/assets/aa06de05-ae9c-41cb-9a15-660961156b00)
+
+If you want to deselect all features, you can either press `Ctrl+Shift+A` or go to `Edit > Select > Deselect Features from the Current Active Layer`
+After this you can return to the Pan Map tool, by clicking the hand icon in the toolbar:
+![image](https://github.com/user-attachments/assets/c59fc356-8a8f-4e74-9f81-5e132739ab0f)
 
